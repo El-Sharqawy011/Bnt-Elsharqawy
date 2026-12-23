@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Everything 💗💞💗</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:#0a0a0c;color:#f5e6ec;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 50% 0%, #2a0a1a 0%, #0a0a0c 55%);z-index:0}
+.hidden{display:none!important}
+.hearts{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.hearts span{position:absolute;bottom:-30px;animation:floatUp linear infinite;opacity:.8;filter:drop-shadow(0 0 8px #ff2e7a)}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+#lock{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;position:relative;z-index:2}
+.big-heart{width:280px;height:260px;background:linear-gradient(145deg,#1a0a12,#2b0a1a);border:1px solid #ff2e7a55;border-radius:50% 50% 50% 50%/55% 55% 45% 45%;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;box-shadow:0 0 50px #ff2e7a44, inset 0 0 30px #ff2e7a22}
+.big-heart img{width:78px;height:78px;border-radius:50%;object-fit:cover;border:2px solid #ff2e7a;box-shadow:0 0 20px #ff2e7a;margin-bottom:10px}
+.big-heart h1{font-size:30px;color:#fff}
+.big-heart h1 span{color:#ff2e7a}
+.big-heart p{font-size:14px;color:#ffb6d1;opacity:.9}
+input{margin-top:28px;width:290px;max-width:90%;padding:15px;border:1px solid #ff2e7a66;border-radius:30px;text-align:center;font-size:16px;outline:none;background:#141014;color:white}
+input::placeholder{color:#888}
+button{margin-top:14px;width:290px;max-width:90%;padding:15px;border:none;border-radius:30px;background:linear-gradient(90deg,#ff2e7a,#ff7ab0);color:white;font-size:17px;font-weight:bold;cursor:pointer;box-shadow:0 10px 30px #ff2e7a66;letter-spacing:.5px}
+button:active{transform:scale(.97)}
+#main{max-width:520px;margin:0 auto;padding:18px 14px 130px;position:relative;z-index:2}
+.card{background:linear-gradient(160deg,#181018,#120a12);border:1px solid #ff2e7a33;border-radius:24px;padding:22px;margin:18px 0;box-shadow:0 15px 35px rgba(0,0,0,.6);text-align:center}
+.card h2{color:#fff;margin-bottom:12px}
+.card h2 span{color:#ff2e7a}
+#letter{min-height:190px;font-size:18px;line-height:1.9;text-align:right;white-space:pre-wrap;color:#ffe3ee}
+.next-btn{background:#111;border:1px solid #ff2e7a;color:#ff8fbb}
+.count{display:flex;gap:10px;justify-content:center;margin:14px 0}
+.count div{background:#0a0a0c;border:1px solid #ff2e7a33;border-radius:16px;padding:14px 8px;flex:1}
+.count b{display:block;font-size:24px;color:#ff2e7a}
+.count span{font-size:12px;color:#aaa}
+.date-row{background:#0d0d10;border:1px solid #ffffff12;border-radius:16px;padding:14px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;color:#eee}
+.date-row b{background:#ff2e7a;color:white;padding:6px 12px;border-radius:20px;font-size:13px;box-shadow:0 0 15px #ff2e7a66}
+.gallery video{width:100%;border-radius:20px;margin:12px 0;object-fit:cover;max-height:420px;border:1px solid #ff2e7a33;box-shadow:0 15px 30px rgba(0,0,0,.6);background:#000}
+.gallery p{color:#ffb6d1;font-size:14px;margin:2px 0 10px}
+.player{position:fixed;bottom:12px;left:12px;right:12px;max-width:520px;margin:auto;background:#151015;border:1px solid #ff2e7a44;border-radius:22px;padding:12px;display:flex;align-items:center;gap:10px;box-shadow:0 15px 35px rgba(0,0,0,.7);z-index:10}
+.player img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #ff2e7a}
+.player .info{flex:1;text-align:right;min-width:0}
+.player .info b{font-size:13px;color:#fff;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player .info small{color:#aaa;font-size:11px}
+.player .bar{height:4px;background:#2a1a22;border-radius:10px;margin-top:6px;overflow:hidden}
+.player .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff2e7a,#ff9eb5);width:0%}
+.player .controls{display:flex;gap:6px;align-items:center}
+.player .controls button{width:38px;height:38px;border-radius:50%;padding:0;margin:0;font-size:15px;box-shadow:none}
+.player .controls button.main{width:46px;height:46px;font-size:18px}
+.footer{text-align:center;font-size:22px;font-weight:bold;color:#ff2e7a;margin-top:20px;letter-spacing:2px}
+.gold{color:#e8c07a;font-size:12px;letter-spacing:3px}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div id="lock">
+  <div class="gold">I LOVE YOU&nbsp;•&nbsp;I LOVE YOU, MY DARLING</div>
+  <div class="big-heart" style="margin-top:14px">
+    <img src="my.jpg" onerror="this.src='https://via.placeholder.com/150/ff2e7a/fff?text=❤️'">
+    <h1>جاهزة؟ <span>💗</span></h1>
+    <p>كل اللي هنا ليكي انتي</p>
+  </div>
+  <p style="margin-top:20px;font-weight:bold;color:#ffb6d1">اكتبي الباسورد ياروحي</p>
+  <input id="passInput" type="password" placeholder="الباسورد ياروحي🫶🏻💗">
+  <button onclick="unlock()">ادخلي يابنوتي🙃🫶🏻</button>
+  <p id="wrong" style="color:#ff5c8a;margin-top:10px;display:none">الباسورد غلط، حاولي تاني 🥺</p>
+</div>
+
+<div id="main" class="hidden">
+  <div class="card">
+    <div class="gold">A LETTER FOR YOU🥹💗</div>
+    <div id="letter" style="margin-top:10px"></div>
+    <button class="next-btn" onclick="showSection('countSection')">اللي بعدو🙃🫶🏻 💗💗</button>
+  </div>
+
+  <div id="countSection" class="card hidden">
+    <h2>بقالنا قد اي مع بعض🙃🫶🏻 <span>💗</span></h2>
+    <p style="color:#ffb6d1">💗 4-10-2025 💗</p>
+    <div class="count">
+      <div><b id="dDays">0</b><span>يوم</span></div>
+      <div><b id="dHours">0</b><span>ساعة</span></div>
+      <div><b id="dMins">0</b><span>دقيقة</span></div>
+      <div><b id="dSecs">0</b><span>ثانية</span></div>
+    </div>
+    <p style="color:#aaa">كل ثانيه بتعدي وانا معاكي بنسي نفسي🥹💗</p>
+    <button class="next-btn" onclick="showSection('datesSection')">اللي بعدو🙃🫶🏻 💗💗</button>
+  </div>
+
+  <div id="datesSection" class="card hidden">
+    <h2>تواريخ <span>ذكرياتنا</span></h2>
+    <div class="date-row"><span>💗 يوم ما عرفنا بعض</span><b>2025-10-04</b></div>
+    <div class="date-row"><span>💗 يوم ما قولتلك بحبك</span><b>2025-11-01</b></div>
+    <div class="date-row"><span>💗 اول خروجه لينا</span><b>2026-08-31</b></div>
+    <div class="date-row"><span>💗 تاني مره اتقبلنا</span><b>2026-09-07</b></div>
+    <button class="next-btn" onclick="showSection('gallerySection')">اللي بعدو🙃🫶🏻 💗💗</button>
+  </div>
+
+  <!-- فيديوهات بس -->
+  <div id="gallerySection" class="hidden">
+    <div class="card"><h2>فاكرة اليوم ده؟</h2><p style="color:#aaa">كل فيديو حكاية لوحدها</p></div>
+    <div class="gallery">
+      <p>🎬 فيديو 1</p>
+      <video controls preload="metadata" src="video1.mp4"></video>
+      <p>🎬 فيديو 2</p>
+      <video controls preload="metadata" src="video2.mp4"></video>
+      <p>🎬 فيديو 3</p>
+      <video controls preload="metadata" src="video3.mp4"></video>
+    </div>
+    <div class="card"><button class="next-btn" onclick="showSection('finalSection')">💗 Message 💗</button></div>
+  </div>
+
+  <div id="finalSection" class="card hidden">
+    <h2>💗💗</h2>
+    <p style="font-size:19px;line-height:1.9;color:#ffe3ee">بعشقگ يانن عيوني🥹<br>انتي اغلي حاجة عندي يانن عيوني<br>بعشقگ</p>
+    <button onclick="showSection('memoriesSection')">اللي بعدو🙃🫶🏻</button>
+  </div>
+
+  <div id="memoriesSection" class="card hidden">
+    <h2>كلام من قلبي ياروح قلبي🥹🫶🏻💗</h2>
+    <p style="color:#aaa">وسط كل الناس قلبي اختارك إنتي ومهما قابلت في حياتي مش هلاقي حد يشبهك إنتي الحلو اللي جه من غير ميعاد والنعمة اللي بحمد ربنا عليها كل يوم وكل اللي بتمناه إننا نفضل سوا ونعيش عمرنا نختار بعض من جديد كل يوم بحبك حب ملوش آخر مش مجرد إنسانة دخلت حياتي إنتي بقيتي أجمل حاجة فيها بقيتي ضحكتي وقت الزعل وراحتي وسط تعب الدنيا وأماني اللي مش عايز أخسره أبداً وجودك جنبي نعمة بحمد ربنا عليها كل يوم وكل اللي بتمناه إننا نفضل سوا ونعيش عمرنا نختار بعض من جديد كل يوم من وسط الدنيا كلها بحبك حب أكبر من أي كلام، وإنتي أجمل نصيب وأحلى قدر في حياتي كلها يا بنت عيني 🥹💗🫂👥❤️💞</p>
+    <div class="footer">I LOVE YOU , MY DARLING GIRL💗</div>
+  </div>
+</div>
+
+<!-- مشغل اغنيتين -->
+<div class="player hidden" id="player">
+  <img id="coverImg" src="cover.jpg" onerror="this.src='https://via.placeholder.com/100/ff2e7a/fff?text=❤️'">
+  <div class="info">
+    <b id="songName">روح قلبي</b>
+    <small id="songCount">1 / 2</small>
+    <div class="bar"><i id="prog"></i></div>
+  </div>
+  <div class="controls">
+    <button onclick="prevSong()">⏮️</button>
+    <button class="main" onclick="togglePlay()" id="playBtn">⏸️</button>
+    <button onclick="nextSong()">⏭️</button>
+  </div>
+  <audio id="audio" loop></audio>
+</div>
+
+<script>
+const PASSWORD = "My love";
+const START_DATE = new Date("2025-10-04T00:00:00");
+const LETTER_TEXT = `انا عملت الهدية دي علشان اصالحك واقولك اني بحبك
+انا بحب كل حاجة فيكي وكل حاجة معاكي
+انتي احلى حاجة حصلتلي في حياتي
+انا بحبك قد كل حاجة في الدنيا مهما اوصفلك
+انا بحبك قد ايه مش هخلص بس اللي اعرفه انك
+غالية عندي واللي بحبك وعلشان نكمل سوا بقا
+ده انا وانت وربنا يخليكي ليا يانن عيوني 🥹💗🫂`;
+
+const SONGS = [
+  { name: "روح قلبي", file: "song1.mp3", cover: "cover.jpg" },
+  { name: "بعشقگ💗", file: "song2.mp3", cover: "cover2.jpg" }
+];
+let currentSong = 0;
+const audio = document.getElementById('audio');
+
+function loadSong(i){
+  currentSong = i;
+  audio.src = SONGS[i].file;
+  document.getElementById('songName').textContent = SONGS[i].name;
+  document.getElementById('songCount').textContent = (i+1) + " / " + SONGS.length;
+  document.getElementById('coverImg').src = SONGS[i].cover;
+  audio.play().then(()=>{ document.getElementById('playBtn').textContent='⏸️'; }).catch(()=>{});
+}
+function nextSong(){ loadSong((currentSong+1) % SONGS.length); }
+function prevSong(){ loadSong((currentSong-1+SONGS.length) % SONGS.length); }
+function togglePlay(){
+  if(audio.paused){ audio.play(); document.getElementById('playBtn').textContent='⏸️'; }
+  else { audio.pause(); document.getElementById('playBtn').textContent='▶️'; }
+}
+audio.addEventListener('timeupdate', ()=>{ if(audio.duration) document.getElementById('prog').style.width=(audio.currentTime/audio.duration*100)+'%'; });
+audio.addEventListener('ended', ()=>{ nextSong(); });
+
+function unlock(){
+  const v = document.getElementById('passInput').value;
+  if(v === PASSWORD){
+    document.getElementById('lock').classList.add('hidden');
+    document.getElementById('main').classList.remove('hidden');
+    document.getElementById('player').classList.remove('hidden');
+    startTyping();
+    loadSong(0);
+  } else { document.getElementById('wrong').style.display='block'; }
+}
+let ti=0;
+function startTyping(){
+  const el=document.getElementById('letter'); el.textContent=''; ti=0;
+  const int=setInterval(()=>{ if(ti<LETTER_TEXT.length){el.textContent+=LETTER_TEXT[ti];ti++;} else clearInterval(int); },35);
+}
+function showSection(id){ document.getElementById(id).classList.remove('hidden'); document.getElementById(id).scrollIntoView({behavior:'smooth'}); if(id==='countSection') startCount(); }
+function startCount(){ setInterval(()=>{ const diff=new Date()-START_DATE; document.getElementById('dDays').textContent=Math.floor(diff/86400000); document.getElementById('dHours').textContent=Math.floor(diff/3600000)%24; document.getElementById('dMins').textContent=Math.floor(diff/60000)%60; document.getElementById('dSecs').textContent=Math.floor(diff/1000)%60; },1000); }
+const heartsBox=document.getElementById('hearts');
+for(let i=0;i<25;i++){ const s=document.createElement('span'); s.textContent=['💕','💗','💓','💞'][Math.floor(Math.random()*4)]; s.style.left=Math.random()*100+'%'; s.style.fontSize=(14+Math.random()*20)+'px'; s.style.animationDuration=(4+Math.random()*5)+'s'; s.style.animationDelay=(Math.random()*5)+'s'; heartsBox.appendChild(s); }
+</script>
+</body>
+</html>
